@@ -1,0 +1,1 @@
+1. [Handling Cookies in Selenium WebDriver](https://artoftesting.com/handling-cookies-in-selenium-webdriver)
